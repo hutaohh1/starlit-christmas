@@ -2,6 +2,13 @@
   "version": 1,
   "photos": [
     {
+      "id": "15afddbd-c415-4d44-bee0-9ebfff072b38",
+      "path": "photos/15afddbd-c415-4d44-bee0-9ebfff072b38.jpg",
+      "caption": "IMG_002",
+      "ownerHash": "52bee6ae721ed81ae5793cd1f7e14beef1dde16b4b860b76acf7c6f3c8c5ee0f",
+      "createdAt": "2026-12-09T11:45:49.806Z"
+    },
+    {
       "id": "ce04bc1e-bbb6-440f-be35-77cf4fa04c36",
       "path": "photos/ce04bc1e-bbb6-440f-be35-77cf4fa04c36.jpg",
       "caption": "微信图片_20261121224307_435_2",
