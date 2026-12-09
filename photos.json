@@ -2,6 +2,13 @@
   "version": 1,
   "photos": [
     {
+      "id": "d91e4908-9a68-407c-aa41-22510aa69542",
+      "path": "photos/d91e4908-9a68-407c-aa41-22510aa69542.jpg",
+      "caption": "IMG_347",
+      "ownerHash": "52bee6ae721ed81ae5793cd1f7e14beef1dde16b4b860b76acf7c6f3c8c5ee0f",
+      "createdAt": "2026-12-09T11:50:28.371Z"
+    },
+    {
       "id": "15afddbd-c415-4d44-bee0-9ebfff072b38",
       "path": "photos/15afddbd-c415-4d44-bee0-9ebfff072b38.jpg",
       "caption": "IMG_002",
